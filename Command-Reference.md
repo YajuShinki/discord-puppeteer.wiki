@@ -1,7 +1,5 @@
 This is a list of all the commands available in Puppeteer, along with detailed descriptions of what they do. The default prefix for commands is `!rp`, so to use a command `cmd`, one would type `rp!cmd`. For the sake of brevity, and due to the fact that this prefix can be changed, prefixes are omitted on this page.
 
-Note that when multiple 
-
 # BASIC COMMANDS
 ## find
 Usage: `find <query>`
